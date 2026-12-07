@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-10-11T12:56:25Z",
+  "last_updated": "2026-12-07T15:11:32Z",
   "plugins": [
     {
       "name": "agent-runtime",
@@ -36,7 +36,7 @@
         "product",
         "discovery"
       ],
-      "required_core_version": ">=0.127.0",
+      "required_core_version": ">=0.449.0",
       "infra_modules": [
         "storage",
         "cdn"
